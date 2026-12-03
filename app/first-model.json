@@ -1,1 +1,1 @@
-{"android": {"play": false, "minBuild": 182, "percent": 100, "stallSeconds": 900, "wifiOnly": true}}
+{"android": {"play": true, "minBuild": 184, "percent": 100, "stallSeconds": 900, "wifiOnly": true}}
