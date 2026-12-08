@@ -1,0 +1,41 @@
+# MemoryAI
+
+> MemoryAI is a free chat app for Android and iPhone that runs AI language models on the phone itself: with a model on the phone it works offline, and the chats stay on the device.
+
+- Free: no subscription, no in-app purchase, no advertising.
+- No account: nothing to sign up for.
+- Offline: an internet connection is needed only to download a model, and for optional extras such as notifications.
+- Platforms: Android 9 or later; iPhone with iOS 16.4 or later.
+- Languages of the app: English, Italian, German, Spanish, French and Portuguese.
+- Kid Mode: a parent PIN, the model and the settings locked, filters for unsafe words and topics. It reduces exposure to unsafe content; it does not eliminate it.
+- Models: Gemma, Qwen, Llama, Phi and DeepSeek models, or a model file of the user's own (GGUF).
+- Made by Facchinits, an independent developer based in Italy. Current version of the app: 1.0.85.
+
+## Pages
+
+- [Home](https://alessandrofacchini.github.io/memoryai/): what the app does, screenshots and frequent questions
+- [User manual](https://alessandrofacchini.github.io/memoryai/guide/): the first start, chatting, models, voice, documents and photos, memory, assistants, Kid Mode, backup, settings, troubleshooting, privacy
+- [Which model to choose](https://alessandrofacchini.github.io/memoryai/models/): the first model the app picks by the phone's memory, the models' results in our test, what people use and how fast the models answer
+- [Tips](https://alessandrofacchini.github.io/memoryai/tips/): short tips on asking, documents, speed and space, privacy and Kid Mode
+- [Connect your computer](https://alessandrofacchini.github.io/memoryai/connect/): how to chat from the phone with a bigger model that runs on a PC or a Mac, with Ollama or LM Studio
+
+## Get the app
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.ts.memoryai): the Android app
+- [App Store](https://apps.apple.com/app/memoryai/id6758719586): the iPhone app
+
+## Privacy
+
+- [Privacy policy](https://alessandrofacchini.github.io/memoryai-privacy/): what the app sends, and to whom
+
+## Optional
+
+- [Manuale (Italiano)](https://alessandrofacchini.github.io/memoryai/it/guide/)
+- [Manual de uso (Español)](https://alessandrofacchini.github.io/memoryai/es/guide/)
+- [Anleitung (Deutsch)](https://alessandrofacchini.github.io/memoryai/de/guide/)
+- [Manuel d'utilisation (Français)](https://alessandrofacchini.github.io/memoryai/fr/guide/)
+- [Manual de uso (Português)](https://alessandrofacchini.github.io/memoryai/pt/guide/)
+- [Quale modello scegliere (Italiano)](https://alessandrofacchini.github.io/memoryai/it/models/)
+- [Consigli (Italiano)](https://alessandrofacchini.github.io/memoryai/it/tips/)
+- [MemoryAI — L'AI privata sul tuo telefono, funziona anche offline (Italiano)](https://alessandrofacchini.github.io/memoryai/it/)
+- [Collega il tuo computer — MemoryAI (Italiano)](https://alessandrofacchini.github.io/memoryai/it/connect/)

@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MemoryAI: um breve manual</title>
+  <meta name="description" content="O MemoryAI é um app de chat que responde com um modelo de inteligência artificial guardado no celular. Com um modelo no celular, funciona sem internet, e os chats permanecem nele.">
+  <meta name="theme-color" content="#0b1a3a">
+  <link rel="icon" type="image/png" sizes="64x64" href="../../assets/img/icon-64.png">
+  <link rel="apple-touch-icon" href="../../assets/img/icon-192.png">
+  <!-- site-gen:head -->
+  <link rel="canonical" href="https://alessandrofacchini.github.io/memoryai/pt/guide/">
+  <link rel="alternate" hreflang="en" href="https://alessandrofacchini.github.io/memoryai/guide/">
+  <link rel="alternate" hreflang="it" href="https://alessandrofacchini.github.io/memoryai/it/guide/">
+  <link rel="alternate" hreflang="es" href="https://alessandrofacchini.github.io/memoryai/es/guide/">
+  <link rel="alternate" hreflang="de" href="https://alessandrofacchini.github.io/memoryai/de/guide/">
+  <link rel="alternate" hreflang="fr" href="https://alessandrofacchini.github.io/memoryai/fr/guide/">
+  <link rel="alternate" hreflang="pt" href="https://alessandrofacchini.github.io/memoryai/pt/guide/">
+  <link rel="alternate" hreflang="x-default" href="https://alessandrofacchini.github.io/memoryai/guide/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MemoryAI">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:url" content="https://alessandrofacchini.github.io/memoryai/pt/guide/">
+  <meta property="og:title" content="MemoryAI: um breve manual">
+  <meta property="og:description" content="O MemoryAI é um app de chat que responde com um modelo de inteligência artificial guardado no celular. Com um modelo no celular, funciona sem internet, e os chats permanecem nele.">
+  <meta property="og:image" content="https://alessandrofacchini.github.io/memoryai/assets/img/social/preview-pt.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MemoryAI — A IA privada que vive no celular">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MemoryAI: um breve manual">
+  <meta name="twitter:description" content="O MemoryAI é um app de chat que responde com um modelo de inteligência artificial guardado no celular. Com um modelo no celular, funciona sem internet, e os chats permanecem nele.">
+  <meta name="twitter:image" content="https://alessandrofacchini.github.io/memoryai/assets/img/social/preview-pt.png">
+  <meta name="apple-itunes-app" content="app-id=6758719586">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "MemoryAI: um breve manual",
+        "description": "O MemoryAI é um app de chat que responde com um modelo de inteligência artificial guardado no celular. Com um modelo no celular, funciona sem internet, e os chats permanecem nele.",
+        "inLanguage": "pt-BR",
+        "dateModified": "2026-12-08",
+        "url": "https://alessandrofacchini.github.io/memoryai/pt/guide/",
+        "mainEntityOfPage": "https://alessandrofacchini.github.io/memoryai/pt/guide/",
+        "image": "https://alessandrofacchini.github.io/memoryai/assets/img/social/preview-pt.png",
+        "author": {
+          "@type": "Organization",
+          "name": "Facchinits"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Facchinits"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "MemoryAI",
+            "item": "https://alessandrofacchini.github.io/memoryai/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "MemoryAI: um breve manual",
+            "item": "https://alessandrofacchini.github.io/memoryai/pt/guide/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <!-- /site-gen:head -->
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../../index.html"><img src="../../assets/img/icon-192.png" alt="" width="34" height="34">MemoryAI</a>
+    <nav class="nav" aria-label="Principal">
+      <a href="../../index.html" hreflang="en">Início</a>
+      <a href="index.html" aria-current="page">Manual</a>
+      <a href="../../models/index.html" hreflang="en">Qual modelo</a>
+      <a href="../../tips/index.html" hreflang="en">Dicas</a>
+      <details class="lang-menu">
+        <summary class="lang"><span class="sr-only">Idioma: </span>Português</summary>
+        <ul>
+          <li><a href="../../guide/index.html" hreflang="en" lang="en">English</a></li>
+          <li><a href="../../it/guide/index.html" hreflang="it" lang="it">Italiano</a></li>
+          <li><a href="../../es/guide/index.html" hreflang="es" lang="es">Español</a></li>
+          <li><a href="../../de/guide/index.html" hreflang="de" lang="de">Deutsch</a></li>
+          <li><a href="../../fr/guide/index.html" hreflang="fr" lang="fr">Français</a></li>
+        </ul>
+      </details>
+    </nav>
+  </div>
+</header>
+
+<main class="doc">
+  <section aria-labelledby="title">
+    <div class="wrap">
+      <p class="kicker">Manual de uso</p>
+      <h1 id="title">MemoryAI: um breve manual</h1>
+      <p class="intro">O MemoryAI é um app de chat que responde com um modelo de inteligência artificial guardado no celular. Com um modelo no celular, funciona sem internet, e os chats permanecem nele.</p>
+      <p>Este manual descreve o app para Android, versão 1.0.85. As notas "No iPhone" indicam em que o iPhone é diferente.</p>
+      <nav class="toc" aria-labelledby="toc-title">
+        <p class="toc-title" id="toc-title">Índice</p>
+        <ol>
+          <li><a href="#what-it-needs">Do que o MemoryAI precisa</a></li>
+          <li><a href="#first-start">A primeira inicialização</a></li>
+          <li><a href="#chatting">Conversar</a></li>
+          <li><a href="#models">Modelos</a></li>
+          <li><a href="#voice">Voz</a></li>
+          <li><a href="#documents-photos">Documentos e fotos</a></li>
+          <li><a href="#memory">Memória</a></li>
+          <li><a href="#assistants">Assistentes</a></li>
+          <li><a href="#kid-mode">Modo Infantil</a></li>
+          <li><a href="#backup-restore">Backup e restauração</a></li>
+          <li><a href="#settings">Configurações úteis</a></li>
+          <li><a href="#computer">Um modelo maior no computador</a></li>
+          <li><a href="#troubleshooting">Se algo der errado</a></li>
+          <li><a href="#privacy-contact">Privacidade e contato</a></li>
+        </ol>
+      </nav>
+      <ul class="related">
+        <li><a href="../../models/index.html" hreflang="en">Qual modelo escolher (em inglês)</a></li>
+        <li><a href="../../tips/index.html" hreflang="en">Dicas (em inglês)</a></li>
+        <li><a href="../../connect/index.html" hreflang="en">Conectar um computador (em inglês)</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="what-it-needs" aria-labelledby="what-it-needs-title">
+    <div class="wrap">
+      <h2 id="what-it-needs-title">Do que o MemoryAI precisa</h2>
+      <p>Um modelo é um arquivo grande, de algumas centenas de megabytes a cerca de seis gigabytes. Modelos maiores respondem melhor, mas precisam de mais memória e de mais espaço.</p>
+      <ul>
+        <li>Android 9 ou mais recente.</li>
+        <li>Espaço livre para um modelo: o app mostra o tamanho de cada modelo antes do download.</li>
+        <li>Internet, apenas para baixar os modelos.</li>
+      </ul>
+      <div class="callout callout-iphone" role="note"><p><span class="callout-label">No iPhone:</span> iOS 16.4 ou mais recente.</p></div>
+    </div>
+  </section>
+
+  <section id="first-start" aria-labelledby="first-start-title">
+    <div class="wrap">
+      <h2 id="first-start-title">A primeira inicialização</h2>
+      <ol>
+        <li>Na tela <strong class="ui">Bem-vindo</strong>, manter selecionado o motor marcado como <strong class="ui">Recomendado</strong> (um motor é o programa que roda os modelos) e tocar em <strong class="ui">Próximo</strong>.</li>
+        <li>Ler as quatro páginas curtas, ou tocar em <strong class="ui">Pular</strong>.</li>
+        <li>Na página <strong class="ui">Modelo recomendado</strong> aparece o modelo escolhido para o celular, com o tamanho e o tempo de download. No Wi-Fi, o download começa sozinho; caso contrário, tocar em <strong class="ui">Baixar agora</strong>.</li>
+        <li>É possível esperar, tocar em <strong class="ui">Continuar enquanto baixa</strong> ou sair do app. Se o Android puder mostrar as notificações do app, uma notificação avisa quando o modelo estiver pronto.</li>
+        <li>Depois de <strong class="ui">Preparando seu modelo...</strong>, o chat é aberto: fazer uma pergunta curta e clara.</li>
+      </ol>
+      <div class="callout callout-note" role="note"><p><span class="callout-label">Nota:</span> Em uma nova instalação, o primeiro modelo pode chegar pelo Google Play. Se o Wi-Fi cair, a página mostra <strong class="ui">Aguardando o Wi-Fi… o download continuará sozinho.</strong></p></div>
+      <div class="callout callout-note" role="note"><p><span class="callout-label">Nota:</span> Depois de <strong class="ui">Pular, escolherei depois</strong>, o app não consegue responder até que um modelo seja baixado na aba <strong class="ui">Modelos</strong>.</p></div>
+      <div class="callout callout-iphone" role="note"><p><span class="callout-label">No iPhone:</span> o primeiro modelo é sempre baixado pelo próprio app, e a pergunta sobre as notificações é feita antes de o download começar.</p></div>
+    </div>
+  </section>
+
+  <section id="chatting" aria-labelledby="chatting-title">
+    <div class="wrap">
+      <h2 id="chatting-title">Conversar</h2>
+      <ul>
+        <li>Digitar no campo de baixo e tocar na seta.</li>
+        <li>Enquanto o modelo escreve, o campo se torna o botão <strong class="ui">Parar Geração</strong>.</li>
+        <li>Tocar e segurar uma mensagem para copiá-la.</li>
+        <li>Abaixo de cada resposta, a bandeira serve para denunciá-la aos desenvolvedores e o ícone de reprodução, para ouvi-la em voz alta.</li>
+        <li>O menu de três pontos, no canto superior direito, contém <strong class="ui">Novo Chat</strong>, <strong class="ui">Compartilhar Chat</strong> (o chat inteiro) e <strong class="ui">Limpar Tudo</strong>, que esvazia apenas o chat aberto.</li>
+        <li>O ícone de três linhas, no canto superior esquerdo, abre <strong class="ui">Chats</strong>: é possível pesquisar, tocar em um chat para abri-lo, renomeá-lo com o lápis, fixá-lo e excluí-lo com a lixeira vermelha.</li>
+      </ul>
+      <div class="callout callout-note" role="note"><p><span class="callout-label">Nota:</span> Ao sair do app enquanto uma resposta está sendo escrita, a resposta é interrompida.</p></div>
+    </div>
+  </section>
+
+  <section id="models" aria-labelledby="models-title">
+    <div class="wrap">
+      <h2 id="models-title">Modelos</h2>
+      <p>Na aba <strong class="ui">Modelos</strong> aparecem o modelo em uso, sob <strong class="ui">Modelo Atual</strong>, e os modelos que podem ser baixados. Uma etiqueta colorida indica o quanto cada modelo é adequado para o celular: <strong class="ui">Adequado para este dispositivo</strong>, <strong class="ui">Tamanho apenas suficiente · pode ser lento</strong> ou <strong class="ui">Grande demais para este dispositivo</strong>.</p>
+      <ol>
+        <li>Para baixar um modelo, tocar nele e depois em <strong class="ui">Baixar Modelo</strong>. Na página do modelo há também <strong class="ui">Pausar Download</strong> e <strong class="ui">Cancelar</strong>.</li>
+        <li>Para trocar de modelo, tocar em <strong class="ui">Usar</strong> ao lado de um modelo baixado. Apenas um modelo fica carregado por vez.</li>
+        <li>Para excluir um modelo, abrir a página dele e tocar em <strong class="ui">Excluir Modelo</strong>. Um modelo em uso precisa antes ser liberado com <strong class="ui">Remover da memória</strong>.</li>
+      </ol>
+      <p>Depois dos primeiros chats bem-sucedidos com o primeiro modelo, um modelo mais capaz pode ser sugerido em um cartão: com <strong class="ui">Baixar</strong>, ele é baixado durante a conversa; com <strong class="ui">Trocar agora</strong>, é carregado; com <strong class="ui">Agora não</strong>, o cartão é removido definitivamente.</p>
+      <p>Para especialistas: o ícone da nuvem, no alto, abre a pesquisa no Hugging Face, uma biblioteca pública de modelos; o ícone do sinal de mais serve para importar um arquivo de modelo próprio.</p>
+    </div>
+  </section>
+
+  <section id="voice" aria-labelledby="voice-title">
+    <div class="wrap">
+      <h2 id="voice-title">Voz</h2>
+      <p>Para ditar, segurar o microfone, falar e soltar. As palavras aparecem no campo e são enviadas depois de três segundos: para corrigi-las, tocar antes no campo. O ditado usa o reconhecimento de voz do Android, que pode funcionar online.</p>
+      <p>Com um modelo que tem a etiqueta <strong class="ui">Áudio</strong>, o microfone grava, em vez disso, uma mensagem de voz para o modelo: soltar e depois tocar na seta.</p>
+      <p>Para falar com as mãos livres, tocar no ícone do fone de ouvido (<strong class="ui">Modo voz</strong>), visível enquanto o campo está vazio. Na primeira vez, o app pede para baixar cerca de 240 MB de arquivos de voz. Depois, falar: o app responde em voz alta e volta a ouvir. Tocar no símbolo redondo para interromper, em <strong class="ui">Desativar microfone</strong> para fechar o microfone e em <strong class="ui">Encerrar</strong> para terminar. Um minuto de silêncio encerra a conversa.</p>
+      <p>A voz segue o idioma do app: inglês, italiano, alemão, francês, espanhol ou português. Em <strong class="ui">Configurações</strong>, <strong class="ui">Falar respostas automaticamente</strong> faz com que cada resposta seja lida em voz alta.</p>
+      <div class="callout callout-note" role="note"><p><span class="callout-label">Nota:</span> No Android, o <strong class="ui">Modo voz</strong> precisa de um celular vendido com pelo menos 6 GB de memória.</p></div>
+      <div class="callout callout-iphone" role="note"><p><span class="callout-label">No iPhone:</span> o ditado é reconhecido no próprio celular, e o <strong class="ui">Modo voz</strong> não tem limite de memória.</p></div>
+    </div>
+  </section>
+
+  <section id="documents-photos" aria-labelledby="documents-photos-title">
+    <div class="wrap">
+      <h2 id="documents-photos-title">Documentos e fotos</h2>
+      <ul>
+        <li>O clipe serve para anexar um arquivo PDF ou de texto (.pdf, .txt, .md) à próxima mensagem. O modelo lê no máximo os primeiros 120.000 caracteres, menos em um chat longo; o app avisa quando apenas a primeira parte foi usada.</li>
+        <li>Um PDF digitalizado ou protegido por senha não pode ser lido.</li>
+        <li>O ícone de imagem aparece apenas com um modelo que tem a etiqueta <strong class="ui">Visão</strong>: é possível escolher de uma a cinco fotos da galeria, conforme o modelo.</li>
+        <li>Para os arquivos sobre os quais são feitas perguntas com frequência, obter primeiro um modelo de embedding, um pequeno ajudante que encontra os trechos certos, com <strong class="ui">Carregar Modelo de Embedding</strong> acima do campo. Depois, tocar em <strong class="ui">Escolher</strong> na linha <strong class="ui">Contexto</strong>, em seguida em <strong class="ui">Gerenciar Documentos</strong> e em <strong class="ui">Adicionar Documento</strong> (PDF, TXT, MD, JPG, PNG).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="memory" aria-labelledby="memory-title">
+    <div class="wrap">
+      <h2 id="memory-title">Memória</h2>
+      <p>A <strong class="ui">Memória de Agente</strong> permite que o app guarde o que o usuário conta sobre si mesmo e use isso nos chats seguintes. No início, ela fica desativada.</p>
+      <ol>
+        <li>Em <strong class="ui">Configurações</strong>, ativar a <strong class="ui">Memória de Agente</strong>. Se aparecer <strong class="ui">Modelo de embedding necessário</strong>, tocar nessa linha e baixar primeiro um modelo de embedding.</li>
+        <li><strong class="ui">Ver Memórias</strong> abre <strong class="ui">Memórias</strong>: o lápis serve para corrigir uma memória, a lixeira para excluí-la, e <strong class="ui">Excluir Todas as Memórias</strong> para excluir todas.</li>
+      </ol>
+      <p>No chat, uma mensagem que o app guardou fica marcada como <strong class="ui">Lembrado</strong>.</p>
+    </div>
+  </section>
+
+  <section id="assistants" aria-labelledby="assistants-title">
+    <div class="wrap">
+      <h2 id="assistants-title">Assistentes</h2>
+      <p>Um assistente é um chat que começa com instruções prontas, como <strong class="ui">Tradutor</strong>, <strong class="ui">Parceiro de Estudos</strong> ou <strong class="ui">Chef</strong>. No menu de três pontos, tocar em <strong class="ui">Novo Chat</strong>: na página <strong class="ui">Escolha um Assistente de IA</strong>, os assistentes estão organizados por tema, com <strong class="ui">Chat em branco</strong> no topo.</p>
+      <p>Para criar um assistente próprio, tocar em <strong class="ui">Criar meu assistente</strong>, escrever as instruções (por exemplo, o idioma desejado) e tocar em <strong class="ui">Salvar</strong>. Com <strong class="ui">Usar em cada novo chat</strong> ativado, um chat iniciado sem escolher um assistente usa o assistente próprio. O lápis ao lado de <strong class="ui">Meu assistente</strong> serve para alterá-lo ou excluí-lo.</p>
+    </div>
+  </section>
+
+  <section id="kid-mode" aria-labelledby="kid-mode-title">
+    <div class="wrap">
+      <h2 id="kid-mode-title">Modo Infantil</h2>
+      <p>O <strong class="ui">Modo Infantil</strong> reduz o conteúdo inseguro para uma criança; não consegue eliminar todos os riscos.</p>
+      <ol>
+        <li>Carregar o modelo que a criança vai usar.</li>
+        <li>Em <strong class="ui">Configurações</strong>, ativar o <strong class="ui">Modo Infantil</strong>.</li>
+        <li>Escolher um PIN de quatro dígitos e digitá-lo de novo para confirmar.</li>
+      </ol>
+      <p>Enquanto ele está ativado, as abas <strong class="ui">Modelos</strong> e <strong class="ui">Configurações</strong> só abrem com o PIN. Arquivos, fotos, microfone e pesquisa na web não são oferecidos, e só aparecem os assistentes de <strong class="ui">Aprendizado &amp; Educação</strong> e <strong class="ui">Utilitários</strong>. Uma pergunta com palavras inseguras recebe uma resposta fixa, que encaminha a criança a um dos pais ou a um professor.</p>
+      <p>Depois que o PIN é inserido, em uma aba bloqueada ou pelo ícone de criança no alto do chat, o app pode ficar desbloqueado: tocar no cadeado aberto, no alto do chat, antes de devolver o celular. Para desativá-lo, abrir <strong class="ui">Configurações</strong>, tocar em <strong class="ui">Modo Infantil</strong> e inserir o PIN de novo.</p>
+      <div class="callout callout-warning" role="note"><p><span class="callout-label">Atenção:</span> O app não consegue mostrar nem redefinir um PIN esquecido: convém anotá-lo. Depois de cinco tentativas erradas, é preciso esperar um minuto.</p></div>
+      <div class="callout callout-note" role="note"><p><span class="callout-label">Nota:</span> Os chats que já estão no celular continuam na lista de chats: excluir antes aqueles que uma criança não deve ler.</p></div>
+    </div>
+  </section>
+
+  <section id="backup-restore" aria-labelledby="backup-restore-title">
+    <div class="wrap">
+      <h2 id="backup-restore-title">Backup e restauração</h2>
+      <p>Um backup é uma cópia dos chats, das memórias, dos documentos e das configurações no próprio Google Drive. Os modelos não são copiados: em um celular novo, é preciso baixá-los de novo. Um backup só é feito quando pedido.</p>
+      <ol>
+        <li>Em <strong class="ui">Configurações</strong>, tocar em <strong class="ui">Backup e Restauração</strong>.</li>
+        <li>Tocar em <strong class="ui">Fazer Backup Agora</strong>. Na primeira vez, escolher a conta do Google que guarda a cópia.</li>
+        <li>Para restaurar um backup, tocar em <strong class="ui">Restaurar da Nuvem</strong> e depois em <strong class="ui">Restaurar</strong>.</li>
+      </ol>
+      <p>Cada novo backup substitui o anterior. Sem a marcação em <strong class="ui">Incluir anexos (imagens, áudio)</strong>, a cópia não inclui imagens nem mensagens de voz.</p>
+      <div class="callout callout-warning" role="note"><p><span class="callout-label">Atenção:</span> Uma restauração substitui os chats, as memórias e as configurações do celular pelos do backup: o que foi escrito depois do backup é perdido. Se a página mostrar em vermelho <strong class="ui">Seu dispositivo possui alterações mais recentes que o último backup na nuvem</strong>, fazer um novo backup em vez disso, ou aceitar a perda dessas alterações.</p></div>
+      <div class="callout callout-iphone" role="note"><p><span class="callout-label">No iPhone:</span> a cópia vai para o iCloud, que precisa do iCloud Drive ativado. O iCloud pode terminar o envio mais tarde: esperar antes de restaurar.</p></div>
+    </div>
+  </section>
+
+  <section id="settings" aria-labelledby="settings-title">
+    <div class="wrap">
+      <h2 id="settings-title">Configurações úteis</h2>
+      <ul>
+        <li><strong class="ui">Idioma do app</strong>: um dos seis idiomas, ou o do celular. A mudança é imediata.</li>
+        <li>Claro ou escuro: conforme a configuração do celular.</li>
+        <li><strong class="ui">Notificações</strong>: novidades sobre recursos e modelos, ativadas ou desativadas.</li>
+        <li><strong class="ui">Motor de Inferência</strong>: <strong class="ui">GEMMA</strong> ou <strong class="ui">LLAMA_CPP</strong>. Cada motor tem a própria lista de modelos, e a troca de motor libera o modelo em uso.</li>
+        <li><strong class="ui">Pesquisa na web</strong>: desativada no início. Depois de ativada, um globo em cada chat permite que o modelo pesquise na web naquele chat; só as palavras da mensagem saem do celular.</li>
+        <li><strong class="ui">Modelo para a NPU (experimental)</strong>: apenas em celulares com um chip adequado.</li>
+        <li><strong class="ui">Verificar Atualizações</strong> e <strong class="ui">Novidades</strong>, no final.</li>
+        <li>Para liberar espaço, excluir os modelos que não são usados.</li>
+      </ul>
+      <div class="callout callout-iphone" role="note"><p><span class="callout-label">No iPhone:</span> <strong class="ui">Verificar Atualizações</strong> não existe.</p></div>
+    </div>
+  </section>
+
+  <section id="computer" aria-labelledby="computer-title">
+    <div class="wrap">
+      <h2 id="computer-title">Um modelo maior no computador</h2>
+      <p>Um PC ou um Mac pode rodar um modelo maior; o celular conversa com esse modelo pelo Wi-Fi de casa.</p>
+      <p>No celular, a função fica em <strong class="ui">Configurações</strong>, sob <strong class="ui">Seu computador</strong>, e na aba <strong class="ui">Modelos</strong>, sob <strong class="ui">No seu computador</strong>: <strong class="ui">Procurar na rede</strong> procura o computador, <strong class="ui">Como preparar seu computador</strong> lista o que fazer nele. O site traz os mesmos passos.</p>
+      <div class="callout callout-iphone" role="note"><p><span class="callout-label">No iPhone:</span> essa função não está no app.</p></div>
+    </div>
+  </section>
+
+  <section id="troubleshooting" aria-labelledby="troubleshooting-title">
+    <div class="wrap">
+      <h2 id="troubleshooting-title">Se algo der errado</h2>
+      <ul>
+        <li><strong class="ui">Aguardando a rede… o download continuará sozinho.</strong></li>
+        <li><strong class="ui">Sem conexão com o servidor. Verifique o Wi-Fi ou os dados móveis e tente novamente.</strong> Depois, iniciar o download de novo. Um download pausado continua com <strong class="ui">Retomar Download</strong>.</li>
+        <li>Espaço insuficiente: o app informa quanto é necessário e quanto há livre. Excluir um modelo ou outros arquivos e começar de novo.</li>
+        <li>Respostas lentas: fechar os outros apps, ou usar um modelo menor com a etiqueta <strong class="ui">Adequado para este dispositivo</strong>.</li>
+        <li>Um modelo não carrega: tentar de novo; se falhar outra vez, fechar o app e abri-lo novamente.</li>
+        <li>O app fechou durante o carregamento de um modelo: na tentativa seguinte, o app avisa, e pode oferecer um modelo mais leve ou <strong class="ui">Carregar mesmo assim</strong>.</li>
+        <li><strong class="ui">O modelo não respondeu a tempo.</strong> Tocar em <strong class="ui">Tentar Novamente</strong> ou em <strong class="ui">Outro modelo</strong>.</li>
+        <li><strong class="ui">Atualização necessária</strong>: esta versão é antiga demais. Tocar em <strong class="ui">Atualizar</strong>. <strong class="ui">Suas conversas e seus modelos são mantidos.</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="privacy-contact" aria-labelledby="privacy-contact-title">
+    <div class="wrap">
+      <h2 id="privacy-contact-title">Privacidade e contato</h2>
+      <p>Os chats, os arquivos, as fotos e as memórias ficam no celular. Os desenvolvedores não têm nenhum servidor que os receba.</p>
+      <p>O app envia estatísticas de uso anônimas, ligadas a um identificador aleatório (por exemplo que um modelo foi carregado, nunca o que foi escrito), relatórios de falhas e de erros e, somente se as notificações forem permitidas, um registro no serviço de notificações do Google. A pesquisa na web, o backup e um modelo no computador enviam dados somente depois de ativados.</p>
+      <p>Para escrever aos desenvolvedores, abrir <strong class="ui">Configurações</strong> e descer até <strong class="ui">Sobre</strong>: <strong class="ui">Contato</strong> mostra o endereço postmaster@facchinits.it, <strong class="ui">Feedback e Relatos de Bugs</strong> abre a página de relatos e <strong class="ui">Política de Privacidade</strong>, a política completa.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 Facchinits</span>
+    <nav aria-label="Rodapé">
+      <a href="../../index.html" hreflang="en">MemoryAI</a>
+      <a href="index.html">Manual de uso</a>
+      <a href="../../models/index.html" hreflang="en">Qual modelo escolher</a>
+      <a href="../../tips/index.html" hreflang="en">Dicas</a>
+      <a href="../../connect/index.html" hreflang="en">Conectar um computador</a>
+      <a href="https://alessandrofacchini.github.io/memoryai-privacy/">Política de privacidade</a>
+      <a href="https://github.com/alessandrofacchini/memoryai-feedback">Feedback</a>
+      <a href="mailto:postmaster@facchinits.it">Contato</a>
+      <a href="../../guide/index.html" hreflang="en" lang="en">English</a>
+      <a href="../../it/guide/index.html" hreflang="it" lang="it">Italiano</a>
+      <a href="../../es/guide/index.html" hreflang="es" lang="es">Español</a>
+      <a href="../../de/guide/index.html" hreflang="de" lang="de">Deutsch</a>
+      <a href="../../fr/guide/index.html" hreflang="fr" lang="fr">Français</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
