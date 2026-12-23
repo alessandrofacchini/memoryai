@@ -22,6 +22,7 @@
 - [AI for children: Kid Mode](https://alessandrofacchini.github.io/memoryai/ai-for-kids/): what Kid Mode locks and filters, what it cannot do, and how to turn it on
 - [Private AI](https://alessandrofacchini.github.io/memoryai/private-ai/): what stays on the phone, what the app sends, and what leaves the phone only when the user turns it on
 - [Ask your documents](https://alessandrofacchini.github.io/memoryai/chat-with-documents/): asking about a PDF, a text file or photos on the phone, and the limits to know
+- [What's new](https://alessandrofacchini.github.io/memoryai/whats-new/): the latest versions of the Android app and what each one brought
 
 ## Get the app
 
@@ -69,6 +70,11 @@
 - [Fragen an deine Dokumente (Deutsch)](https://alessandrofacchini.github.io/memoryai/de/chat-with-documents/)
 - [Interroger vos documents (Français)](https://alessandrofacchini.github.io/memoryai/fr/chat-with-documents/)
 - [Pergunte aos seus documentos (Português)](https://alessandrofacchini.github.io/memoryai/pt/chat-with-documents/)
+- [Novità (Italiano)](https://alessandrofacchini.github.io/memoryai/it/whats-new/)
+- [Novedades (Español)](https://alessandrofacchini.github.io/memoryai/es/whats-new/)
+- [Neuigkeiten (Deutsch)](https://alessandrofacchini.github.io/memoryai/de/whats-new/)
+- [Nouveautés (Français)](https://alessandrofacchini.github.io/memoryai/fr/whats-new/)
+- [Novidades (Português)](https://alessandrofacchini.github.io/memoryai/pt/whats-new/)
 - [MemoryAI — L'AI privata sul tuo telefono, funziona anche offline (Italiano)](https://alessandrofacchini.github.io/memoryai/it/)
 - [MemoryAI — IA privada en tu teléfono que funciona sin conexión (Español)](https://alessandrofacchini.github.io/memoryai/es/)
 - [MemoryAI — Private KI auf dem Smartphone, die offline funktioniert (Deutsch)](https://alessandrofacchini.github.io/memoryai/de/)
