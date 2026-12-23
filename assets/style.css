@@ -277,4 +277,8 @@ h1 { font-size: clamp(28px, 3.6vw, 40px); line-height: 1.15; letter-spacing: -0.
 }
 .nav .lang-menu li a { display: block; padding: 8px 12px; border-radius: 8px; color: #fff; font-size: 15px; }
 .nav .lang-menu li a:hover { background: rgba(255, 255, 255, 0.1); }
+
+.uses { text-align: center; }
+.uses .related { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; }
+.uses .related li { margin: 0; }
 /* site-gen:end */
