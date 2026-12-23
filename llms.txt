@@ -70,4 +70,8 @@
 - [Interroger vos documents (Français)](https://alessandrofacchini.github.io/memoryai/fr/chat-with-documents/)
 - [Pergunte aos seus documentos (Português)](https://alessandrofacchini.github.io/memoryai/pt/chat-with-documents/)
 - [MemoryAI — L'AI privata sul tuo telefono, funziona anche offline (Italiano)](https://alessandrofacchini.github.io/memoryai/it/)
+- [MemoryAI — IA privada en tu teléfono que funciona sin conexión (Español)](https://alessandrofacchini.github.io/memoryai/es/)
+- [MemoryAI — Private KI auf dem Smartphone, die offline funktioniert (Deutsch)](https://alessandrofacchini.github.io/memoryai/de/)
+- [MemoryAI — L'IA privée sur votre téléphone, qui fonctionne hors ligne (Français)](https://alessandrofacchini.github.io/memoryai/fr/)
+- [MemoryAI — IA privada no seu celular que funciona offline (Português)](https://alessandrofacchini.github.io/memoryai/pt/)
 - [Collega il tuo computer — MemoryAI (Italiano)](https://alessandrofacchini.github.io/memoryai/it/connect/)
